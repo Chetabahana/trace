@@ -1,0 +1,2111 @@
+{
+  "key_used": 169,
+  "row_count": 48,
+  "rows": [
+    {
+      "pos": "1;1;1;1"
+    },
+    {
+      "pos": "1;1;1;2"
+    },
+    {
+      "pos": "1;1;2;1"
+    },
+    {
+      "pos": "1;1;3;1"
+    },
+    {
+      "pos": "1;1;3;2"
+    },
+    {
+      "pos": "1;1;4;1"
+    },
+    {
+      "pos": "1;1;4;2"
+    },
+    {
+      "pos": "1;2;1;1"
+    },
+    {
+      "pos": "1;2;1;2"
+    },
+    {
+      "pos": "1;2;2;1"
+    },
+    {
+      "pos": "1;2;2;2"
+    },
+    {
+      "pos": "1;2;3;1"
+    },
+    {
+      "pos": "1;2;4;1"
+    },
+    {
+      "pos": "1;2;4;2"
+    },
+    {
+      "pos": "1;3;1;1"
+    },
+    {
+      "pos": "1;3;1;2"
+    },
+    {
+      "pos": "1;3;2;1"
+    },
+    {
+      "pos": "1;3;2;2"
+    },
+    {
+      "pos": "1;4;1;1"
+    },
+    {
+      "pos": "1;4;2;1"
+    },
+    {
+      "pos": "1;4;3;1"
+    },
+    {
+      "pos": "1;4;3;2"
+    },
+    {
+      "pos": "1;5;1;1"
+    },
+    {
+      "pos": "1;5;2;1"
+    },
+    {
+      "pos": "1;5;3;1"
+    },
+    {
+      "pos": "1;5;3;2"
+    },
+    {
+      "pos": "1;5;4;1"
+    },
+    {
+      "pos": "1;6;1;1"
+    },
+    {
+      "pos": "1;6;1;2"
+    },
+    {
+      "pos": "1;6;2;1"
+    },
+    {
+      "pos": "1;6;2;2"
+    },
+    {
+      "pos": "1;6;3;1"
+    },
+    {
+      "pos": "1;6;3;2"
+    },
+    {
+      "pos": "1;7;1;1"
+    },
+    {
+      "pos": "1;7;2;1"
+    },
+    {
+      "pos": "1;7;3;1"
+    },
+    {
+      "pos": "1;7;3;2"
+    },
+    {
+      "pos": "1;7;4;1"
+    },
+    {
+      "pos": "1;7;4;2"
+    },
+    {
+      "pos": "1;7;5;1"
+    },
+    {
+      "pos": "1;7;6;1"
+    },
+    {
+      "pos": "1;7;6;2"
+    },
+    {
+      "pos": "1;7;7;1"
+    },
+    {
+      "pos": "1;7;7;2"
+    },
+    {
+      "pos": "1;7;8;1"
+    },
+    {
+      "pos": "1;7;8;2"
+    },
+    {
+      "pos": "1;7;9;1"
+    },
+    {
+      "pos": "1;7;9;2"
+    }
+  ],
+  "body": [
+    {
+      "login": "Chetabahana",
+      "id": 36441664,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjM2NDQxNjY0",
+      "url": "https://api.github.com/orgs/Chetabahana",
+      "repos_url": "https://api.github.com/orgs/Chetabahana/repos",
+      "events_url": "https://api.github.com/orgs/Chetabahana/events",
+      "hooks_url": "https://api.github.com/orgs/Chetabahana/hooks",
+      "issues_url": "https://api.github.com/orgs/Chetabahana/issues",
+      "members_url": "https://api.github.com/orgs/Chetabahana/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/Chetabahana/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36441664?v=4",
+      "description": null,
+      "name": "Chetabahana",
+      "company": null,
+      "blog": "chetabahana.com",
+      "location": "Chetabahana - Indonesia",
+      "email": null,
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 27,
+      "public_gists": 3,
+      "followers": 3,
+      "following": 0,
+      "html_url": "https://github.com/Chetabahana",
+      "created_at": "2018-02-13T10:37:18Z",
+      "updated_at": "2025-07-15T11:44:36Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 1896,
+      "collaborators": 0,
+      "billing_email": "montysridara@gmail.com",
+      "default_repository_permission": "read",
+      "members_can_create_repositories": true,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "all",
+      "members_can_create_public_repositories": true,
+      "members_can_create_private_repositories": true,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "Chetabahana",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 1,
+        "seats": 1
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "1 blue_1",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "2 blue_2"
+        },
+        {
+          "name": "feed",
+          "spin": "3 blue_3"
+        },
+        {
+          "name": "lexer",
+          "spin": "4 blue_4"
+        },
+        {
+          "name": "parser",
+          "spin": "5 purple_5"
+        },
+        {
+          "name": "syntax",
+          "spin": "6 purple_0"
+        },
+        {
+          "name": "grammar",
+          "spin": "7 red_1"
+        }
+      ],
+      "key2": [
+        {
+          "name": "artifacts",
+          "spin": "8 red_2"
+        },
+        {
+          "name": "attribute",
+          "spin": "9 red_3"
+        },
+        {
+          "name": "method",
+          "spin": "10 red_4"
+        },
+        {
+          "name": "model",
+          "spin": "11 yellow_5"
+        },
+        {
+          "name": "trace",
+          "spin": "12 yellow_0",
+          "span": {
+            "roi": {
+              "roi_t1": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 600,
+                "default": 37,
+                "optimize": false
+              },
+              "roi_p1": {
+                "type": "DecimalParameter",
+                "low": 0.001,
+                "high": 0,
+                "default": 0,
+                "decimals": 4,
+                "optimize": true
+              },
+              "roi_t2": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 600,
+                "default": 14,
+                "optimize": false
+              },
+              "roi_p2": {
+                "type": "DecimalParameter",
+                "low": 0.0126,
+                "high": 0.0154,
+                "default": 0.014,
+                "decimals": 4,
+                "optimize": true
+              },
+              "roi_t3": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 600,
+                "default": 2,
+                "optimize": false
+              },
+              "roi_p3": {
+                "type": "DecimalParameter",
+                "low": 0.0369,
+                "high": 0.0451,
+                "default": 0.041,
+                "decimals": 4,
+                "optimize": true
+              }
+            },
+            "stoploss": {
+              "atr_stoploss_multiplier": {
+                "type": "DecimalParameter",
+                "low": 1.35,
+                "high": 1.65,
+                "default": 1.5,
+                "decimals": 2,
+                "optimize": true
+              }
+            },
+            "trailing": {
+              "trailing_stop": {
+                "type": "BooleanParameter",
+                "default": true,
+                "optimize": true
+              },
+              "trailing_stop_positive": {
+                "type": "DecimalParameter",
+                "low": 0.132,
+                "high": 0.162,
+                "default": 0.147,
+                "decimals": 3,
+                "optimize": true
+              },
+              "trailing_stop_positive_offset": {
+                "type": "DecimalParameter",
+                "low": 0.192,
+                "high": 0.234,
+                "default": 0.213,
+                "decimals": 3,
+                "optimize": true
+              },
+              "trailing_only_offset_is_reached": {
+                "type": "BooleanParameter",
+                "default": true,
+                "optimize": true
+              }
+            },
+            "max_open_trades": {
+              "max_open_trades": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 14,
+                "default": 7,
+                "optimize": true
+              }
+            },
+            "buy": {
+              "buy_additional_indicator": {
+                "type": "CategoricalParameter",
+                "choices": [
+                  "NONE"
+                ],
+                "default": "STOCHRSI, TTM",
+                "optimize": true
+              },
+              "buy_fast_dema": {
+                "type": "CategoricalParameter",
+                "choices": [
+                  "5",
+                  "8",
+                  "13",
+                  "21"
+                ],
+                "default": "8",
+                "optimize": true
+              },
+              "buy_fib_level": {
+                "type": "CategoricalParameter",
+                "choices": [
+                  "0.236",
+                  "0.382",
+                  "0.618",
+                  "0.786"
+                ],
+                "default": "0.236",
+                "optimize": true
+              },
+              "buy_rsi": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 98,
+                "default": 49,
+                "optimize": true
+              },
+              "buy_slow_ema": {
+                "type": "CategoricalParameter",
+                "choices": [
+                  "34",
+                  "55",
+                  "89",
+                  "144"
+                ],
+                "default": "34",
+                "optimize": true
+              },
+              "buy_stoch_osc": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 66,
+                "default": 33,
+                "optimize": true
+              },
+              "buy_swing_period": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 84,
+                "default": 42,
+                "optimize": true
+              },
+              "period": {
+                "type": "IntParameter",
+                "low": 10,
+                "high": 110,
+                "default": 60,
+                "optimize": true
+              },
+              "smoothD": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 18,
+                "default": 9,
+                "optimize": true
+              },
+              "smoothK": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 6,
+                "default": 3,
+                "optimize": true
+              }
+            },
+            "sell": {
+              "sell_additional_indicator": {
+                "type": "CategoricalParameter",
+                "choices": [
+                  "NONE"
+                ],
+                "default": "FIBBO",
+                "optimize": true
+              },
+              "sell_fib_level": {
+                "type": "CategoricalParameter",
+                "choices": [
+                  "0.236",
+                  "0.382",
+                  "0.618",
+                  "0.786"
+                ],
+                "default": "0.236",
+                "optimize": true
+              },
+              "sell_rsi": {
+                "type": "IntParameter",
+                "low": 145,
+                "high": 245,
+                "default": 195,
+                "optimize": true
+              },
+              "sell_rsi_threshold": {
+                "type": "IntParameter",
+                "low": 176,
+                "high": 276,
+                "default": 226,
+                "optimize": true
+              },
+              "sell_stoch_osc": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 64,
+                "default": 32,
+                "optimize": true
+              }
+            },
+            "protection": {
+              "cooldown_lookback": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 100,
+                "default": 0,
+                "optimize": true
+              },
+              "lookback_period_candles": {
+                "type": "IntParameter",
+                "low": 40,
+                "high": 140,
+                "default": 90,
+                "optimize": true
+              },
+              "low_profit_trade_limit": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 100,
+                "default": 0,
+                "optimize": true
+              },
+              "max_drawdown_trade_limit": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 42,
+                "default": 21,
+                "optimize": true
+              },
+              "stop_duration_candles": {
+                "type": "IntParameter",
+                "low": 116,
+                "high": 216,
+                "default": 166,
+                "optimize": true
+              },
+              "trade_limit": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 16,
+                "default": 8,
+                "optimize": true
+              },
+              "use_low_profit": {
+                "type": "BooleanParameter",
+                "default": false,
+                "optimize": true
+              },
+              "use_max_drawdown_protection": {
+                "type": "BooleanParameter",
+                "default": false,
+                "optimize": true
+              },
+              "use_stop_protection": {
+                "type": "BooleanParameter",
+                "default": false,
+                "optimize": true
+              }
+            }
+          }
+        },
+        {
+          "name": "track",
+          "spin": "13 green_1"
+        }
+      ]
+    },
+    {
+      "login": "FeedMapping",
+      "id": 11927583,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjExOTI3NTgz",
+      "url": "https://api.github.com/orgs/FeedMapping",
+      "repos_url": "https://api.github.com/orgs/FeedMapping/repos",
+      "events_url": "https://api.github.com/orgs/FeedMapping/events",
+      "hooks_url": "https://api.github.com/orgs/FeedMapping/hooks",
+      "issues_url": "https://api.github.com/orgs/FeedMapping/issues",
+      "members_url": "https://api.github.com/orgs/FeedMapping/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/FeedMapping/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11927583?v=4",
+      "description": "eQuantum Project - Assign Prime Identity",
+      "name": "Everything is Connected",
+      "company": null,
+      "blog": "https://eq19.com/feed",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 33,
+      "public_gists": 0,
+      "followers": 1,
+      "following": 0,
+      "html_url": "https://github.com/FeedMapping",
+      "created_at": "2015-04-13T15:42:55Z",
+      "updated_at": "2024-05-09T04:51:13Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 2,
+      "owned_private_repos": 1,
+      "private_gists": 0,
+      "disk_usage": 452224,
+      "collaborators": 0,
+      "billing_email": "admin@eq19.com",
+      "default_repository_permission": "none",
+      "members_can_create_repositories": false,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "none",
+      "members_can_create_public_repositories": false,
+      "members_can_create_private_repositories": false,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "eQ19",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 1,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "14 green_2",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "15 green_3"
+        },
+        {
+          "name": "feed",
+          "spin": "16 green_4"
+        },
+        {
+          "name": "lexer",
+          "spin": "17 cyan_5"
+        },
+        {
+          "name": "parser",
+          "spin": "18 cyan_0"
+        },
+        {
+          "name": "syntax",
+          "spin": "19 blue_1"
+        },
+        {
+          "name": "grammar",
+          "spin": "20 blue_2"
+        }
+      ],
+      "key2": [
+        {
+          "name": "primify",
+          "spin": "21 blue_3"
+        },
+        {
+          "name": "corpus",
+          "spin": "22 blue_4"
+        },
+        {
+          "name": "depot",
+          "spin": "23 purple_5"
+        },
+        {
+          "name": "build",
+          "spin": "24 purple_0"
+        },
+        {
+          "name": "factory",
+          "spin": "25 purple_1"
+        },
+        {
+          "name": "headings",
+          "spin": "26 purple_2"
+        }
+      ]
+    },
+    {
+      "login": "GlobalZones",
+      "id": 11951874,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjExOTUxODc0",
+      "url": "https://api.github.com/orgs/GlobalZones",
+      "repos_url": "https://api.github.com/orgs/GlobalZones/repos",
+      "events_url": "https://api.github.com/orgs/GlobalZones/events",
+      "hooks_url": "https://api.github.com/orgs/GlobalZones/hooks",
+      "issues_url": "https://api.github.com/orgs/GlobalZones/issues",
+      "members_url": "https://api.github.com/orgs/GlobalZones/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/GlobalZones/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11951874?v=4",
+      "description": "₠Quantum Project",
+      "name": "Elementary Particles",
+      "company": null,
+      "blog": "https://eq19.com/feed",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 13,
+      "public_gists": 0,
+      "followers": 0,
+      "following": 0,
+      "html_url": "https://github.com/GlobalZones",
+      "created_at": "2015-04-14T22:56:23Z",
+      "updated_at": "2023-11-17T14:10:36Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 69833,
+      "collaborators": 0,
+      "billing_email": "admin@eq19.com",
+      "default_repository_permission": "none",
+      "members_can_create_repositories": false,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "none",
+      "members_can_create_public_repositories": false,
+      "members_can_create_private_repositories": false,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "main",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 1,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "27 purple_3",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "28 purple_4"
+        },
+        {
+          "name": "feed",
+          "spin": "29 blue_5"
+        },
+        {
+          "name": "lexer",
+          "spin": "30 blue_0"
+        },
+        {
+          "name": "parser",
+          "spin": "31 cyan_1"
+        },
+        {
+          "name": "syntax",
+          "spin": "32 cyan_2"
+        },
+        {
+          "name": "grammar",
+          "spin": "33 cyan_3"
+        }
+      ],
+      "key2": [
+        {
+          "name": "rapidjson",
+          "spin": "34 cyan_4"
+        },
+        {
+          "name": "ventoy",
+          "spin": "35 cyan_5"
+        },
+        {
+          "name": "magisk",
+          "spin": "36 cyan_0"
+        },
+        {
+          "name": "duckdb",
+          "spin": "37 blue_1"
+        },
+        {
+          "name": "ci",
+          "spin": "38 blue_2"
+        },
+        {
+          "name": "templates",
+          "spin": "39 blue_3"
+        }
+      ]
+    },
+    {
+      "login": "HybridModels",
+      "id": 11951641,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjExOTUxNjQx",
+      "url": "https://api.github.com/orgs/HybridModels",
+      "repos_url": "https://api.github.com/orgs/HybridModels/repos",
+      "events_url": "https://api.github.com/orgs/HybridModels/events",
+      "hooks_url": "https://api.github.com/orgs/HybridModels/hooks",
+      "issues_url": "https://api.github.com/orgs/HybridModels/issues",
+      "members_url": "https://api.github.com/orgs/HybridModels/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/HybridModels/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11951641?v=4",
+      "description": "₠Quantum Project",
+      "name": "Symmetric Expansion",
+      "company": null,
+      "blog": "https://eq19.com/maps",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 17,
+      "public_gists": 0,
+      "followers": 0,
+      "following": 0,
+      "html_url": "https://github.com/HybridModels",
+      "created_at": "2015-04-14T22:32:05Z",
+      "updated_at": "2025-04-23T04:55:01Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 145475,
+      "collaborators": 0,
+      "billing_email": "admin@eq19.com",
+      "default_repository_permission": "none",
+      "members_can_create_repositories": false,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "none",
+      "members_can_create_public_repositories": false,
+      "members_can_create_private_repositories": false,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "main",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 2,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "40 blue_4",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "41 purple_5"
+        },
+        {
+          "name": "feed",
+          "spin": "42 purple_0"
+        },
+        {
+          "name": "lexer",
+          "spin": "43 red_1"
+        },
+        {
+          "name": "parser",
+          "spin": "44 red_2"
+        },
+        {
+          "name": "syntax",
+          "spin": "45 red_3"
+        },
+        {
+          "name": "grammar",
+          "spin": "46 red_4"
+        }
+      ],
+      "key2": [
+        {
+          "name": "falcon",
+          "spin": "47 yellow_5"
+        },
+        {
+          "name": "webpack",
+          "spin": "48 yellow_0"
+        },
+        {
+          "name": "wikibox",
+          "spin": "49 yellow_1"
+        },
+        {
+          "name": "transparency",
+          "spin": "50 yellow_2"
+        },
+        {
+          "name": "flavio",
+          "spin": "51 yellow_3"
+        },
+        {
+          "name": "ta-lib",
+          "spin": "52 yellow_4"
+        }
+      ]
+    },
+    {
+      "login": "JunctionTerms",
+      "id": 11951714,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjExOTUxNzE0",
+      "url": "https://api.github.com/orgs/JunctionTerms",
+      "repos_url": "https://api.github.com/orgs/JunctionTerms/repos",
+      "events_url": "https://api.github.com/orgs/JunctionTerms/events",
+      "hooks_url": "https://api.github.com/orgs/JunctionTerms/hooks",
+      "issues_url": "https://api.github.com/orgs/JunctionTerms/issues",
+      "members_url": "https://api.github.com/orgs/JunctionTerms/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/JunctionTerms/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11951714?v=4",
+      "description": "₠Quantum Project",
+      "name": "Multiple Universes",
+      "company": null,
+      "blog": "https://eq19.com/parser",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 14,
+      "public_gists": 0,
+      "followers": 0,
+      "following": 0,
+      "html_url": "https://github.com/JunctionTerms",
+      "created_at": "2015-04-14T22:38:47Z",
+      "updated_at": "2024-05-04T08:53:09Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 0,
+      "collaborators": 0,
+      "billing_email": "admin@eq19.com",
+      "default_repository_permission": "none",
+      "members_can_create_repositories": false,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "none",
+      "members_can_create_public_repositories": false,
+      "members_can_create_private_repositories": false,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "main",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 4,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "53 red_5",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "54 red_0"
+        },
+        {
+          "name": "feed",
+          "spin": "55 red_1"
+        },
+        {
+          "name": "lexer",
+          "spin": "56 red_2"
+        },
+        {
+          "name": "parser",
+          "spin": "57 red_3"
+        },
+        {
+          "name": "syntax",
+          "spin": "58 red_4"
+        },
+        {
+          "name": "grammar",
+          "spin": "59 yellow_5"
+        }
+      ],
+      "key2": [
+        {
+          "name": "flakes",
+          "spin": "60 yellow_0"
+        },
+        {
+          "name": "jsonix",
+          "spin": "61 green_1"
+        },
+        {
+          "name": "lanyon",
+          "spin": "62 green_2"
+        },
+        {
+          "name": "wiki",
+          "spin": "63 green_3"
+        },
+        {
+          "name": "wikitemplate",
+          "spin": "64 green_4"
+        },
+        {
+          "name": "progit",
+          "spin": "65 green_5"
+        }
+      ]
+    },
+    {
+      "login": "KernelPatterns",
+      "id": 11951861,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjExOTUxODYx",
+      "url": "https://api.github.com/orgs/KernelPatterns",
+      "repos_url": "https://api.github.com/orgs/KernelPatterns/repos",
+      "events_url": "https://api.github.com/orgs/KernelPatterns/events",
+      "hooks_url": "https://api.github.com/orgs/KernelPatterns/hooks",
+      "issues_url": "https://api.github.com/orgs/KernelPatterns/issues",
+      "members_url": "https://api.github.com/orgs/KernelPatterns/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/KernelPatterns/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11951861?v=4",
+      "description": "eQuantum Project",
+      "name": "Hidden Dimensions",
+      "company": null,
+      "blog": "https://eq19.com/syntax",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 20,
+      "public_gists": 0,
+      "followers": 0,
+      "following": 0,
+      "html_url": "https://github.com/KernelPatterns",
+      "created_at": "2015-04-14T22:54:25Z",
+      "updated_at": "2025-04-26T23:38:29Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 0,
+      "collaborators": 0,
+      "billing_email": "admin@tophyips.info",
+      "default_repository_permission": "none",
+      "members_can_create_repositories": false,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "none",
+      "members_can_create_public_repositories": false,
+      "members_can_create_private_repositories": false,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "main",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 1,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "66 green_0",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "67 yellow_1"
+        },
+        {
+          "name": "feed",
+          "spin": "68 yellow_2"
+        },
+        {
+          "name": "lexer",
+          "spin": "69 yellow_3"
+        },
+        {
+          "name": "parser",
+          "spin": "70 yellow_4"
+        },
+        {
+          "name": "syntax",
+          "spin": "71 red_5"
+        },
+        {
+          "name": "grammar",
+          "spin": "72 red_0"
+        }
+      ],
+      "key2": [
+        {
+          "name": "ccxt",
+          "spin": "73 purple_1"
+        },
+        {
+          "name": "superalgos",
+          "spin": "74 purple_2"
+        },
+        {
+          "name": "indodax",
+          "spin": "75 purple_3"
+        },
+        {
+          "name": "advance",
+          "spin": "76 purple_4"
+        },
+        {
+          "name": "core",
+          "spin": "77 purple_5"
+        },
+        {
+          "name": "freqtrade",
+          "spin": "78 purple_0"
+        }
+      ]
+    },
+    {
+      "login": "MappingSystem",
+      "id": 36441943,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjM2NDQxOTQz",
+      "url": "https://api.github.com/orgs/MappingSystem",
+      "repos_url": "https://api.github.com/orgs/MappingSystem/repos",
+      "events_url": "https://api.github.com/orgs/MappingSystem/events",
+      "hooks_url": "https://api.github.com/orgs/MappingSystem/hooks",
+      "issues_url": "https://api.github.com/orgs/MappingSystem/issues",
+      "members_url": "https://api.github.com/orgs/MappingSystem/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/MappingSystem/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36441943?v=4",
+      "description": "₠Quantum Project",
+      "name": "Basic Transformation",
+      "company": null,
+      "blog": "https://eq19.com/grammar",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 75,
+      "public_gists": 0,
+      "followers": 1,
+      "following": 0,
+      "html_url": "https://github.com/MappingSystem",
+      "created_at": "2018-02-13T10:49:15Z",
+      "updated_at": "2025-07-15T11:44:36Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 15,
+      "owned_private_repos": 14,
+      "private_gists": 0,
+      "disk_usage": 380419,
+      "collaborators": 2,
+      "billing_email": "admin@eq19.com",
+      "default_repository_permission": "none",
+      "members_can_create_repositories": true,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "all",
+      "members_can_create_public_repositories": true,
+      "members_can_create_private_repositories": true,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": false,
+      "members_can_change_repo_visibility": false,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": true,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": false,
+      "members_can_create_teams": false,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "Chetabahana",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": false,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 12,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "79 red_1",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "80 red_2"
+        },
+        {
+          "name": "feed",
+          "spin": "81 red_3"
+        },
+        {
+          "name": "lexer",
+          "spin": "82 red_4"
+        },
+        {
+          "name": "parser",
+          "spin": "83 yellow_5"
+        },
+        {
+          "name": "syntax",
+          "spin": "84 yellow_0"
+        },
+        {
+          "name": "grammar",
+          "spin": "85 yellow_1"
+        }
+      ],
+      "key2": [
+        {
+          "name": "flowchart",
+          "spin": "86 yellow_2"
+        },
+        {
+          "name": "sequence",
+          "spin": "87 yellow_3"
+        },
+        {
+          "name": "tree",
+          "spin": "88 yellow_4"
+        },
+        {
+          "name": "route",
+          "spin": "89 red_5"
+        },
+        {
+          "name": "channel",
+          "spin": "90 red_0"
+        },
+        {
+          "name": "skema",
+          "spin": "91 red_1"
+        }
+      ]
+    },
+    {
+      "login": "NeuralSystem",
+      "id": 11951884,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjExOTUxODg0",
+      "url": "https://api.github.com/orgs/NeuralSystem",
+      "repos_url": "https://api.github.com/orgs/NeuralSystem/repos",
+      "events_url": "https://api.github.com/orgs/NeuralSystem/events",
+      "hooks_url": "https://api.github.com/orgs/NeuralSystem/hooks",
+      "issues_url": "https://api.github.com/orgs/NeuralSystem/issues",
+      "members_url": "https://api.github.com/orgs/NeuralSystem/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/NeuralSystem/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11951884?v=4",
+      "description": "₠Quantum Project",
+      "name": "Fundamental Forces",
+      "company": null,
+      "blog": "https://eq19.com/grammar",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 13,
+      "public_gists": 0,
+      "followers": 0,
+      "following": 0,
+      "html_url": "https://github.com/NeuralSystem",
+      "created_at": "2015-04-14T22:57:31Z",
+      "updated_at": "2024-05-04T08:44:14Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 0,
+      "collaborators": 0,
+      "billing_email": "admin@tophyips.info",
+      "default_repository_permission": "none",
+      "members_can_create_repositories": false,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "none",
+      "members_can_create_public_repositories": false,
+      "members_can_create_private_repositories": false,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "main",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 2,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "92 red_2",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "93 red_3"
+        },
+        {
+          "name": "feed",
+          "spin": "94 red_4"
+        },
+        {
+          "name": "lexer",
+          "spin": "95 red_5"
+        },
+        {
+          "name": "parser",
+          "spin": "96 red_0"
+        },
+        {
+          "name": "syntax",
+          "spin": "97 purple_1"
+        },
+        {
+          "name": "grammar",
+          "spin": "98 purple_2"
+        }
+      ],
+      "key2": [
+        {
+          "name": "collab",
+          "spin": "99 purple_3"
+        },
+        {
+          "name": "now",
+          "spin": "100 purple_4"
+        },
+        {
+          "name": "wheel",
+          "spin": "101 blue_5"
+        },
+        {
+          "name": "prefixfree",
+          "spin": "102 blue_0"
+        },
+        {
+          "name": "slick",
+          "spin": "103 cyan_1"
+        },
+        {
+          "name": "query",
+          "spin": "104 cyan_2"
+        }
+      ]
+    },
+    {
+      "login": "ObjectModules",
+      "id": 11951330,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjExOTUxMzMw",
+      "url": "https://api.github.com/orgs/ObjectModules",
+      "repos_url": "https://api.github.com/orgs/ObjectModules/repos",
+      "events_url": "https://api.github.com/orgs/ObjectModules/events",
+      "hooks_url": "https://api.github.com/orgs/ObjectModules/hooks",
+      "issues_url": "https://api.github.com/orgs/ObjectModules/issues",
+      "members_url": "https://api.github.com/orgs/ObjectModules/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/ObjectModules/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11951330?v=4",
+      "description": "₠Quantum Project",
+      "name": "Vibrating Strings",
+      "company": null,
+      "blog": "https://eq19.com/lexer",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 14,
+      "public_gists": 0,
+      "followers": 0,
+      "following": 0,
+      "html_url": "https://github.com/ObjectModules",
+      "created_at": "2015-04-14T22:01:01Z",
+      "updated_at": "2024-05-21T09:49:06Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 111744,
+      "collaborators": 0,
+      "billing_email": "admin@eq19.com",
+      "default_repository_permission": "read",
+      "members_can_create_repositories": true,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "all",
+      "members_can_create_public_repositories": true,
+      "members_can_create_private_repositories": true,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "main",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 1,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "105 cyan_3",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "106 cyan_4"
+        },
+        {
+          "name": "feed",
+          "spin": "107 green_5"
+        },
+        {
+          "name": "lexer",
+          "spin": "108 green_0"
+        },
+        {
+          "name": "parser",
+          "spin": "109 yellow_1"
+        },
+        {
+          "name": "syntax",
+          "spin": "110 yellow_2"
+        },
+        {
+          "name": "grammar",
+          "spin": "111 yellow_3"
+        }
+      ],
+      "key2": [
+        {
+          "name": "steps",
+          "spin": "112 yellow_4"
+        },
+        {
+          "name": "bash",
+          "spin": "113 red_5"
+        },
+        {
+          "name": "store",
+          "spin": "114 red_0"
+        },
+        {
+          "name": "gtm",
+          "spin": "115 red_1"
+        },
+        {
+          "name": "jekyll",
+          "spin": "116 red_2"
+        },
+        {
+          "name": "alzheimer",
+          "spin": "117 red_3"
+        }
+      ]
+    },
+    {
+      "login": "VirtualNetworks",
+      "id": 11951705,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjExOTUxNzA1",
+      "url": "https://api.github.com/orgs/VirtualNetworks",
+      "repos_url": "https://api.github.com/orgs/VirtualNetworks/repos",
+      "events_url": "https://api.github.com/orgs/VirtualNetworks/events",
+      "hooks_url": "https://api.github.com/orgs/VirtualNetworks/hooks",
+      "issues_url": "https://api.github.com/orgs/VirtualNetworks/issues",
+      "members_url": "https://api.github.com/orgs/VirtualNetworks/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/VirtualNetworks/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11951705?v=4",
+      "description": "We develop an Integrated Scripts under The eQuantum Project",
+      "name": "Virtual Community",
+      "company": null,
+      "blog": null,
+      "location": "Indonesia",
+      "email": null,
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 14,
+      "public_gists": 0,
+      "followers": 1,
+      "following": 0,
+      "html_url": "https://github.com/VirtualNetworks",
+      "created_at": "2015-04-14T22:37:57Z",
+      "updated_at": "2024-05-19T04:46:13Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 0,
+      "collaborators": 0,
+      "billing_email": "admin@tophyips.info",
+      "default_repository_permission": "none",
+      "members_can_create_repositories": false,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "none",
+      "members_can_create_public_repositories": false,
+      "members_can_create_private_repositories": false,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "main",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 2,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "118 red_4",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "119 red_5"
+        },
+        {
+          "name": "feed",
+          "spin": "120 red_0"
+        },
+        {
+          "name": "lexer",
+          "spin": "121 red_1"
+        },
+        {
+          "name": "parser",
+          "spin": "122 red_2"
+        },
+        {
+          "name": "syntax",
+          "spin": "123 red_3"
+        },
+        {
+          "name": "grammar",
+          "spin": "124 red_4"
+        }
+      ],
+      "key2": [
+        {
+          "name": "boulder",
+          "spin": "125 red_5"
+        },
+        {
+          "name": "imdisk",
+          "spin": "126 red_0"
+        },
+        {
+          "name": "liquid",
+          "spin": "127 purple_1"
+        },
+        {
+          "name": "jib",
+          "spin": "128 purple_2"
+        },
+        {
+          "name": "cerbot",
+          "spin": "129 purple_3"
+        },
+        {
+          "name": "raphael",
+          "spin": "130 purple_4"
+        }
+      ]
+    },
+    {
+      "login": "WeakNegative",
+      "id": 11951695,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjExOTUxNjk1",
+      "url": "https://api.github.com/orgs/WeakNegative",
+      "repos_url": "https://api.github.com/orgs/WeakNegative/repos",
+      "events_url": "https://api.github.com/orgs/WeakNegative/events",
+      "hooks_url": "https://api.github.com/orgs/WeakNegative/hooks",
+      "issues_url": "https://api.github.com/orgs/WeakNegative/issues",
+      "members_url": "https://api.github.com/orgs/WeakNegative/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/WeakNegative/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11951695?v=4",
+      "description": "eQuantum Project - Weak Negative Boson",
+      "name": "Quadratic Polynomials",
+      "company": null,
+      "blog": "https://eq19.com/syntax",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 14,
+      "public_gists": 0,
+      "followers": 0,
+      "following": 0,
+      "html_url": "https://github.com/WeakNegative",
+      "created_at": "2015-04-14T22:37:11Z",
+      "updated_at": "2024-05-04T08:32:51Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 0,
+      "collaborators": 0,
+      "billing_email": "admin@tophyips.info",
+      "default_repository_permission": "none",
+      "members_can_create_repositories": false,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "none",
+      "members_can_create_public_repositories": false,
+      "members_can_create_private_repositories": false,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "main",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 1,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "131 blue_5",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "132 blue_0"
+        },
+        {
+          "name": "feed",
+          "spin": "133 blue_1"
+        },
+        {
+          "name": "lexer",
+          "spin": "134 blue_2"
+        },
+        {
+          "name": "parser",
+          "spin": "135 blue_3"
+        },
+        {
+          "name": "syntax",
+          "spin": "136 blue_4"
+        },
+        {
+          "name": "grammar",
+          "spin": "137 purple_5"
+        }
+      ],
+      "key2": [
+        {
+          "name": "ohmyzsh",
+          "spin": "138 purple_0"
+        },
+        {
+          "name": "grub",
+          "spin": "139 red_1"
+        },
+        {
+          "name": "scrapy",
+          "spin": "140 red_2"
+        },
+        {
+          "name": "screen",
+          "spin": "141 red_3"
+        },
+        {
+          "name": "wpt",
+          "spin": "142 red_4"
+        },
+        {
+          "name": "slickmap",
+          "spin": "143 red_5"
+        }
+      ]
+    },
+    {
+      "login": "WeakPositive",
+      "id": 17930497,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjE3OTMwNDk3",
+      "url": "https://api.github.com/orgs/WeakPositive",
+      "repos_url": "https://api.github.com/orgs/WeakPositive/repos",
+      "events_url": "https://api.github.com/orgs/WeakPositive/events",
+      "hooks_url": "https://api.github.com/orgs/WeakPositive/hooks",
+      "issues_url": "https://api.github.com/orgs/WeakPositive/issues",
+      "members_url": "https://api.github.com/orgs/WeakPositive/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/WeakPositive/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17930497?v=4",
+      "description": "eQuantum Project - Weak Positive Boson",
+      "name": "Truncated Perturbation",
+      "company": null,
+      "blog": "https://eq19.com/parser",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 13,
+      "public_gists": 0,
+      "followers": 0,
+      "following": 0,
+      "html_url": "https://github.com/WeakPositive",
+      "created_at": "2016-03-18T15:02:55Z",
+      "updated_at": "2024-05-04T08:31:35Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 0,
+      "collaborators": 0,
+      "billing_email": "admin@eq19.com",
+      "default_repository_permission": "write",
+      "members_can_create_repositories": true,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "all",
+      "members_can_create_public_repositories": true,
+      "members_can_create_private_repositories": true,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "main",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 1,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "144 red_0",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "145 red_1"
+        },
+        {
+          "name": "feed",
+          "spin": "146 red_2"
+        },
+        {
+          "name": "lexer",
+          "spin": "147 red_3"
+        },
+        {
+          "name": "parser",
+          "spin": "148 red_4"
+        },
+        {
+          "name": "syntax",
+          "spin": "149 yellow_5"
+        },
+        {
+          "name": "grammar",
+          "spin": "150 yellow_0"
+        }
+      ],
+      "key2": [
+        {
+          "name": "openoffice",
+          "spin": "151 green_1"
+        },
+        {
+          "name": "mtkimg",
+          "spin": "152 green_2"
+        },
+        {
+          "name": "ace",
+          "spin": "153 green_3"
+        },
+        {
+          "name": "buildozer",
+          "spin": "154 green_4"
+        },
+        {
+          "name": "firadisk",
+          "spin": "155 green_5"
+        },
+        {
+          "name": "underscore",
+          "spin": "156 green_0"
+        }
+      ]
+    },
+    {
+      "login": "ZeroWeak",
+      "id": 18101900,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjE4MTAxOTAw",
+      "url": "https://api.github.com/orgs/ZeroWeak",
+      "repos_url": "https://api.github.com/orgs/ZeroWeak/repos",
+      "events_url": "https://api.github.com/orgs/ZeroWeak/events",
+      "hooks_url": "https://api.github.com/orgs/ZeroWeak/hooks",
+      "issues_url": "https://api.github.com/orgs/ZeroWeak/issues",
+      "members_url": "https://api.github.com/orgs/ZeroWeak/members{/member}",
+      "public_members_url": "https://api.github.com/orgs/ZeroWeak/public_members{/member}",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18101900?v=4",
+      "description": "eQuantum Project - Zero Weak Boson",
+      "name": "Wormhole Theory",
+      "company": null,
+      "blog": "https://eq19.com/lexer",
+      "location": "Indonesia",
+      "email": "admin@eq19.com",
+      "twitter_username": null,
+      "is_verified": false,
+      "has_organization_projects": true,
+      "has_repository_projects": true,
+      "public_repos": 28,
+      "public_gists": 0,
+      "followers": 0,
+      "following": 0,
+      "html_url": "https://github.com/ZeroWeak",
+      "created_at": "2016-03-27T15:30:20Z",
+      "updated_at": "2024-05-09T04:50:17Z",
+      "archived_at": null,
+      "type": "Organization",
+      "total_private_repos": 0,
+      "owned_private_repos": 0,
+      "private_gists": 0,
+      "disk_usage": 234920,
+      "collaborators": 0,
+      "billing_email": "admin@eq19.com",
+      "default_repository_permission": "read",
+      "members_can_create_repositories": true,
+      "two_factor_requirement_enabled": false,
+      "members_allowed_repository_creation_type": "all",
+      "members_can_create_public_repositories": true,
+      "members_can_create_private_repositories": true,
+      "members_can_create_internal_repositories": false,
+      "members_can_create_pages": true,
+      "members_can_fork_private_repositories": false,
+      "web_commit_signoff_required": false,
+      "deploy_keys_enabled_for_repositories": false,
+      "members_can_delete_repositories": true,
+      "members_can_change_repo_visibility": true,
+      "members_can_invite_outside_collaborators": true,
+      "members_can_delete_issues": false,
+      "display_commenter_full_name_setting_enabled": false,
+      "readers_can_create_discussions": true,
+      "members_can_create_teams": true,
+      "members_can_view_dependency_insights": true,
+      "default_repository_branch": "eQ19",
+      "members_can_create_public_pages": true,
+      "members_can_create_private_pages": true,
+      "plan": {
+        "name": "free",
+        "space": 976562499,
+        "private_repos": 10000,
+        "filled_seats": 1,
+        "seats": 0
+      },
+      "advanced_security_enabled_for_new_repositories": false,
+      "dependabot_alerts_enabled_for_new_repositories": false,
+      "dependabot_security_updates_enabled_for_new_repositories": false,
+      "dependency_graph_enabled_for_new_repositories": false,
+      "secret_scanning_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_enabled_for_new_repositories": false,
+      "secret_scanning_push_protection_custom_link_enabled": false,
+      "secret_scanning_push_protection_custom_link": null,
+      "secret_scanning_validity_checks_enabled": false,
+      "spin": "157 yellow_1",
+      "key1": [
+        {
+          "name": "maps",
+          "spin": "158 yellow_2"
+        },
+        {
+          "name": "feed",
+          "spin": "159 yellow_3"
+        },
+        {
+          "name": "lexer",
+          "spin": "160 yellow_4"
+        },
+        {
+          "name": "parser",
+          "spin": "161 yellow_5"
+        },
+        {
+          "name": "syntax",
+          "spin": "162 yellow_0"
+        },
+        {
+          "name": "grammar",
+          "spin": "163 green_1"
+        }
+      ],
+      "key2": [
+        {
+          "name": "pysme",
+          "spin": "164 green_2"
+        },
+        {
+          "name": "numqi",
+          "spin": "165 green_3"
+        },
+        {
+          "name": "pyrate",
+          "spin": "166 green_4"
+        },
+        {
+          "name": "nthmc",
+          "spin": "167 cyan_5"
+        },
+        {
+          "name": "spectral",
+          "spin": "168 cyan_0"
+        },
+        {
+          "name": "algorithms",
+          "spin": "169 cyan_1"
+        }
+      ]
+    }
+  ]
+}

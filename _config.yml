@@ -4,16 +4,16 @@ span: span7
 title: eQuantum
 baseurl: /trace
 repository: Chetabahana/trace
-action: Chetabahana/model/actions/runs/16498812766
+action: Chetabahana/model/actions/runs/48734893186
 description: 
 
-#debug:
-#  dist: false
-#  compress: true
-#  shortcodes: true
+debug:
+  dist: false
+  compress: true
+  shortcodes: true
 
 lsi: false
-incremental: true
+incremental: false
 highlighter: rouge
 plugins_dir: _plugins
 
@@ -24,22 +24,31 @@ kramdown:
   math_engine: mathjax
   syntax_highlighter: rouge
 
+mathjax:
+  tex:
+    inlineMath:
+      - ["$", "$"]
+      - ["\\(", "\\)"]
+    displayMath:
+      - ["$$", "$$"]
+      - ["\\[", "\\]"]
+  svg:
+    fontCache: "global"
+
 readme_index:
   with_frontmatter: true
 
 exclude:
   - LICENSE
   - vendor/
-  - action.yml  
+  - action.yml
   - Dockerfile
 
 plugins:
-  - jemoji
   - jekyll-gist
   - jekyll-avatar
   - jekyll-mentions
   - jekyll-paginate
-  - jekyll-coffeescript
   - jekyll-readme-index
   - jekyll-default-layout
   - jekyll-relative-links
