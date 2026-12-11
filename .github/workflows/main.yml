@@ -20,7 +20,6 @@ on:
   #push:
   workflow_run:
     types: [completed]
-    #workflows: ["pages-build"]
     workflows: ["pages-build-deployment"]
   repository_dispatch:
     types: [trigger_action, retry_workflow]
@@ -55,6 +54,7 @@ permissions: write-all
         
 # 🕸️ Global Environment
 env:
+  ATTEMPT: ${{ github.run_attempt }}
   REPO_NAME: ${{ github.repository }}
   GH_TOKEN: ${{ secrets.ACCESS_TOKEN }}
   RERUN_RUNNER: ${{ vars.RERUN_RUNNER }}
@@ -71,87 +71,79 @@ jobs:
       matrix:
         config:
           - { os: ubuntu-latest, jobs_id: 1 }
-          - { os: macos-latest, jobs_id: 2 }
-    env:
-      JOBS_ID: ${{ matrix.config.jobs_id }}
-      DOC: '${{ vars.TARGET_REPOSITORY }}.wiki'
-      REDUCE_EPOCH: ${{ github.event.inputs.REDUCE_EPOCH || 'false' }}
-      REMOVE_RUNNER: ${{ github.event.inputs.REMOVE_RUNNER || 'false' }}
-      BYPASS_LEXERING: ${{ github.event.inputs.BYPASS_LEXERING || 'false' }}
+          #- { os: macos-latest, jobs_id: 2 }
+          - { os: macos-15-intel, jobs_id: 2 }
 
     runs-on: ${{ matrix.config.os }}
     continue-on-error: ${{ matrix.config.jobs_id != 1 }}
+
+    env:
+      JOBS_ID: ${{ matrix.config.jobs_id }}
+      REDUCE_EPOCH: ${{ inputs.REDUCE_EPOCH || 'false' }}
+      REMOVE_RUNNER: ${{ inputs.REMOVE_RUNNER || 'false' }}
+      BYPASS_LEXERING: ${{ inputs.BYPASS_LEXERING || 'false' }}
 
     steps:
       - name: 📥 Checkout
         uses: actions/checkout@v6
         with:
           token: ${{ secrets.ACCESS_TOKEN }}
-          repository: ${{ env.JOBS_ID != 1 && env.DOC || '' }}
+          ref: ${{ runner.os == 'macOS' && 'gh-source' || '' }}
           submodules: ${{ env.JOBS_ID != 1 && 'recursive' || false }}
-        if: ${{ !(env.JOBS_ID == 1 && env.BYPASS_LEXERING == 'true') }}
+          repository: ${{ env.JOBS_ID == 2 && env.TARGET_REPOSITORY || '' }}
           
       - name: ⚙️ Build Maps
         uses: eq19/maps@v8
         id: build-parser
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          chat_id: ${{ secrets.MESSAGE_API }}
-          api_key: ${{ secrets.ACCESS_API }}
-          api_secret: ${{ secrets.ACCESS_KEY }}
-          pypi_token: ${{ secrets.PYPI_TOKEN }}
-          bot_token: ${{ secrets.MONITOR_TOKEN }}
-          logs_token: ${{ secrets.WARNING_TOKEN }}
           credentials: ${{ secrets.GCP_CREDENTIALS }}
           docker_hub_token: ${{ secrets.DOCKER_HUB_TOKEN }}
           docker_hub_password: ${{ secrets.DOCKER_HUB_PASSWORD }}
-        if: ${{ !(env.JOBS_ID == 1 && env.BYPASS_LEXERING == 'true') }}
 
       - name: 🪂 Feed Mapping
         uses: eq19/feed@v6
         id: feed-mapping
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          chat_id: ${{ secrets.MESSAGE_API }}
-          api_key: ${{ secrets.ACCESS_API }}
-          api_secret: ${{ secrets.ACCESS_KEY }}
-          pypi_token: ${{ secrets.PYPI_TOKEN }}
-          live_token: ${{ secrets.LIVE_TOKEN }}
-          bot_token: ${{ secrets.MONITOR_TOKEN }}
-          logs_token: ${{ secrets.WARNING_TOKEN }}
           credentials: ${{ secrets.GCP_CREDENTIALS }}
           docker_hub_token: ${{ secrets.DOCKER_HUB_TOKEN }}
           docker_hub_password: ${{ secrets.DOCKER_HUB_PASSWORD }}
-          initiate_pauli_sum: ${{ toJSON(steps.build-parser.outputs) }}
-        if: ${{ !(env.JOBS_ID == 1 && env.BYPASS_LEXERING == 'true') }}
+        if: ${{ !(env.JOBS_ID == 1 && env.RUN_MODE == 'MEC30' && env.REMOVE_RUNNER == 'false') }}
 
       - name: 🏃‍♂️ Lexering Runner
         uses: eq19/lexer@v4
         id: set-lexering
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          config: ${{ secrets.CONFIG_JSON }}
-          chat_id: ${{ secrets.MESSAGE_API }}
-          api_key: ${{ secrets.ACCESS_API }}
-          api_secret: ${{ secrets.ACCESS_KEY }}
-          pypi_token: ${{ secrets.PYPI_TOKEN }}
-          bot_token: ${{ secrets.MONITOR_TOKEN }}
-          live_token: ${{ secrets.LIVE_TOKEN }}
-          logs_token: ${{ secrets.WARNING_TOKEN }}
-          credentials: ${{ secrets.GCP_CREDENTIALS }}
           docker_hub_token: ${{ secrets.DOCKER_HUB_TOKEN }}
           docker_hub_password: ${{ secrets.DOCKER_HUB_PASSWORD }}
           initiate_pauli_sum: ${{ toJSON(steps.build-parser.outputs) }}
-        if: ${{ !(env.JOBS_ID == 1 && env.BYPASS_LEXERING == 'true') }}
+          failure_status: ${{ contains(steps.feed-mapping.conclusion, 'failure') }}
+        if: ${{ !(env.JOBS_ID == 1 && env.RUN_MODE == 'MEC30' && env.REMOVE_RUNNER == 'false') }}
 
       - name: 📋 Generate Outputs
         shell: bash
         id: gen_outputs
+        env:
+          ACCESS_API: ${{ secrets.ACCESS_API }}
+          ACCESS_KEY: ${{ secrets.ACCESS_KEY }}
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          DOCKER_HUB_PASSWORD: ${{ secrets.DOCKER_HUB_PASSWORD }}
+          DOCKER_HUB_TOKEN: ${{ secrets.DOCKER_HUB_TOKEN }}
+          GCP_ACCOUNT: ${{ secrets.GCP_ACCOUNT }}
+          GCP_CREDENTIALS: ${{ secrets.GCP_CREDENTIALS }}
+          GCP_ID_RSA: ${{ secrets.GCP_ID_RSA }}
+          GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
+          JEKYLL_GITHUB_OWNER: ${{ secrets.JEKYLL_GITHUB_OWNER }}
+          JEKYLL_GITHUB_TOKEN: ${{ secrets.JEKYLL_GITHUB_TOKEN }}
+          LIVE_TOKEN: ${{ secrets.LIVE_TOKEN }}
+          MESSAGE_API: ${{ secrets.MESSAGE_API }}
+          MONITOR_TOKEN: ${{ secrets.MONITOR_TOKEN }}
+          PYPI_TOKEN: ${{ secrets.PYPI_TOKEN }}
+          REPO_SOURCE: ${{ secrets.REPO_SOURCE }}
+          WARNING_TOKEN: ${{ secrets.WARNING_TOKEN }}
         run: |
-          output=${{ steps.feed-mapping.outputs.addition || steps.set-lexering.outputs.multiplication }}
-          bash /Users/runner/work/_actions/eq19/eq19/v2/.github/entrypoint/gcp.sh
-          echo "output_${id}=${output}" >> "${GITHUB_OUTPUT}"
-        if: ${{ env.JOBS_ID == 2 }}
+          DIR="$(dirname "$(dirname "$GITHUB_WORKSPACE")")"
+          bash "$DIR/_actions/eq19/eq19/v2/.github/entrypoint/gcp.sh"
+        if: ${{ !(env.RUN_MODE == 'MEC30' && env.BYPASS_LEXERING == 'true') }}
 
     outputs:
       # ♻️ Simulate Gell-Mann Matrices
@@ -161,27 +153,37 @@ jobs:
 
   parsering:
     strategy:
-      matrix:
-        config:
-          - { os: self-hosted, jobs_id: 3 }
-          - { os: windows-latest, jobs_id: 4 }
-
-      # 💢 Completeness relations
       max-parallel: 1
       fail-fast: false
-
-    env:
-      JOBS_ID: ${{ matrix.config.jobs_id }}
-      IP_ADDRESS: '${{ needs.lexering.outputs.address }}'
-      REDUCE_EPOCH: ${{ github.event.inputs.REDUCE_EPOCH }}
-      REMOVE_RUNNER: ${{ github.event.inputs.REMOVE_RUNNER }}
-      PASS: ${{ contains(needs.lexering.result, 'success') }}
-      BYPASS_LEXERING: ${{ github.event.inputs.BYPASS_LEXERING }}
+      matrix:
+        config: >-
+          ${{ fromJSON(
+            (inputs.RUN_MODE == 'MEC30' &&
+             inputs.BYPASS_LEXERING == 'true') &&
+            '[{"os":"windows-latest","jobs_id":4,"display_id":3}]' ||
+            '[{"os":"self-hosted","jobs_id":3,"display_id":3},{"os":"windows-latest","jobs_id":4,"display_id":4}]'
+          ) }}
 
     ## ✔️ Completeness status
     needs: lexering
     runs-on: ${{ matrix.config.os }}
+    if: >-
+      ${{ !cancelled() &&
+        (needs.lexering.result == 'success' ||
+         (inputs.RUN_MODE == 'MEC30' &&
+          inputs.BYPASS_LEXERING == 'true')
+      ) }}
     continue-on-error: ${{ matrix.config.jobs_id == 3 && true || false }}
+    name: "parsering (${{ matrix.config.os }}, ${{ matrix.config.display_id }})"
+
+    env:
+      JOBS_ID: ${{ matrix.config.jobs_id }}
+      WIKI: '${{ vars.TARGET_REPOSITORY }}.wiki'
+      REDUCE_EPOCH: ${{ inputs.REDUCE_EPOCH }}
+      REMOVE_RUNNER: ${{ inputs.REMOVE_RUNNER }}
+      BYPASS_LEXERING: ${{ inputs.BYPASS_LEXERING }}
+      IP_ADDRESS: '${{ needs.lexering.outputs.address }}'
+      PASS: ${{ contains(needs.lexering.result, 'success') }}
 
     steps:
       - name: 📥 Checkout
@@ -190,23 +192,20 @@ jobs:
         with:
           submodules: recursive
           token: ${{ secrets.ACCESS_TOKEN }}
-          repository: ${{ env.TARGET_REPOSITORY }}
-          ref: ${{ env.JOBS_ID == 3 && 'gh-source' || 'gh-pages' }}                  
+          ref: ${{ env.JOBS_ID != 3 && 'gh-pages' || '' }}
+          repository: ${{ env.JOBS_ID == 4 && env.TARGET_REPOSITORY || env.WIKI }}
 
       - name: 🚀 Setup Parser
         #if: ${{ env.PASS == 'true' }}
         uses: eq19/parser@v2
         id: set-parser
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
           chat_id: ${{ secrets.MESSAGE_API }}
           api_key: ${{ secrets.ACCESS_API }}
           api_secret: ${{ secrets.ACCESS_KEY }}
-          pypi_token: ${{ secrets.PYPI_TOKEN }}
           live_token: ${{ secrets.LIVE_TOKEN }}
           bot_token: ${{ secrets.MONITOR_TOKEN }}
           logs_token: ${{ secrets.WARNING_TOKEN }}
-          credentials: ${{ secrets.GCP_CREDENTIALS }}
           pauli_sum: ${{ needs.lexering.outputs.function }}
           failure_status: ${{ contains(steps.check-out.conclusion, 'failure') ||
             (env.JOBS_ID == 4 && contains(needs.lexering.result, 'failure')) }}
@@ -216,9 +215,6 @@ jobs:
         uses: eq19/syntax@v2
         id: eval-syntax
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          api_key: ${{ secrets.ACCESS_API }}
-          api_secret: ${{ secrets.ACCESS_KEY }}
           credentials: ${{ secrets.GCP_CREDENTIALS }}
           pauli_sum: ${{ toJSON(steps.set-parser.outputs) }}
           failure_status: ${{ contains(steps.set-parser.conclusion, 'failure') ||
@@ -229,9 +225,6 @@ jobs:
         id: grammar-rules
         if: always()
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          credentials: ${{ secrets.GCP_CREDENTIALS }}
           pauli_sum: ${{ toJSON(steps.eval-syntax.outputs) }}
           failure_status: ${{ contains(steps.eval-syntax.conclusion, 'failure') ||
             (env.JOBS_ID == 4 && contains(needs.lexering.result, 'failure')) }}
-          #manual_force_cancel: gh run cancel 19411342256 --repo eq19/grammar --force
