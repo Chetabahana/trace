@@ -74,13 +74,13 @@ if [ -d /mnt/disks/deeplearning/usr/local/sbin ]; then
 
   fi
 
-  echo -e "\n$hr\nRestart all applications\n$hr"
+  echo -e "\n$hr\nRestart all\n$hr"
   $DOCKER exec mydb supervisorctl reread
   $DOCKER exec mydb supervisorctl update
 
-  $DOCKER exec mydb supervisorctl start postgres || true
+  #$DOCKER exec mydb supervisorctl start postgres || true
   $DOCKER exec mydb supervisorctl start freqtrade_dry || true
-  $DOCKER exec mydb supervisorctl start freqtrade_live || true
+  #$DOCKER exec mydb supervisorctl start freqtrade_live || true
 
   set_monitor
 

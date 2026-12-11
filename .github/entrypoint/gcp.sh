@@ -1,12 +1,7 @@
 #!/bin/bash
 
-if [[ $RERUN_RUNNER == 'false' ]]; then
-  echo "No runner is available. Continue to $TARGET_REPOSITORY"
-  gh workflow run "main.yml" --repo "$TARGET_REPOSITORY"
-  echo "Canceling the current workflow..."
-  gh run cancel $GITHUB_RUN_ID --repo "$REPO_NAME"
-  # Sleep briefly to ensure the cancellation goes through before the step finishes
-  sleep 10 
+if [[ "$JOBS_ID" == "1" ]]; then
+  [[ "$RUN_MODE" != "MEC30" ]] && bash "$GITHUB_WORKSPACE/user_data/ft_client/test_client/feed.sh" "$RUN_MODE"
   exit 0
 fi
 
@@ -16,23 +11,70 @@ max_retries=10
 interval=60
 
 for ((i=1; i<=max_retries; i++)); do
-    echo "Check $i of $max_retries..."
+  echo "Check $i of $max_retries..."
 
-    HEADER="Accept: application/vnd.github+json"
-    RESPONSE=$(gh api -H "${HEADER}" repos/$REPO_NAME/actions/runners)
-    TOTAL_COUNT=$(echo "$RESPONSE" | jq '.total_count')
-    STATUS=$(echo "$RESPONSE" | jq -r --arg NAME "$RUNNER_TITLE" '.runners[] | select(.name == $NAME).status')
+  HEADER="Accept: application/vnd.github+json"
+  RESPONSE=$(gh api -H "${HEADER}" repos/$REPO_NAME/actions/runners)
+  TOTAL_COUNT=$(echo "$RESPONSE" | jq '.total_count')
+  STATUS=$(echo "$RESPONSE" | jq -r --arg NAME "$RUNNER_TITLE" '.runners[] | select(.name == $NAME).status')
 
-    if [[ "$TOTAL_COUNT" -gt 0 && "$STATUS" != "offline" ]]; then
-        echo "Condition fulfilled ✅"
-        exit 0
+  if [[ "$TOTAL_COUNT" -gt 0 && "$STATUS" != "offline" ]]; then
+
+    secrets=$(curl -s -H "Authorization: token $GH_TOKEN" \
+      -H "Accept: application/vnd.github.v3+json" \
+      "https://api.github.com/repos/$REPO_NAME/actions/secrets" | jq -r '.secrets[].name')
+
+    errors=0
+
+    for secret in $secrets; do
+      echo "${!secret}" | sed -n '/./p' > .validated_secret_temp
+
+      if [ ! -s .validated_secret_temp ]; then
+        echo "❌ Error: Secret '$secret' is empty or contains only whitespace" >&2
+        ((errors++))
+      else
+        gh secret set "$secret" --repo $TARGET_REPOSITORY --body "${!secret}"
+        echo "✅ Secret '$secret' successfully set"
+      fi
+    done
+
+    rm -f .validated_secret_temp
+
+    if [ $errors -gt 0 ]; then
+      echo "❌ $errors secrets failed validation"
+      gh run cancel $GITHUB_RUN_ID --repo "$REPO_NAME"
     fi
 
-    if [ $i -lt $max_retries ]; then
-      wait=$((i * interval))
-      sleep $wait
-    fi
+    exit 0
+  fi
+
+  if [ $i -lt $max_retries ]; then
+    wait=$((i * interval))
+    sleep $wait
+  fi
 done
 
 echo "Condition not fulfilled after $max_retries checks ❌"
-gh workflow run "main.yml" --repo "$REPO_NAME" --raw-field "RUN_MODE=MEC30" --raw-field "REMOVE_RUNNER=true"
+
+HEADER="Accept: application/vnd.github+json"
+PARAMS_JSON=$(gh variable get PARAMS_JSON --repo "$REPO_NAME")
+REMOVE_REPOSITORY=$(gh variable get REMOVE_REPOSITORY --repo "$REPO_NAME")
+RESPONSE=$(gh api -H "${HEADER}" repos/$REMOVE_REPOSITORY/actions/runners)
+TOTAL_COUNT=$(echo "$RESPONSE" | jq '.total_count')
+STATUS=$(echo "$RESPONSE" | jq -r --arg NAME "$RUNNER_TITLE" '.runners[] | select(.name == $NAME).status')
+
+if [[ "$TOTAL_COUNT" -gt 0 && "$STATUS" != "offline" ]]; then
+  gh variable set PARAMS_JSON --repo "$REMOVE_REPOSITORY" --body "$PARAMS_JSON"
+  gh workflow run "main.yml" --repo "$REMOVE_REPOSITORY" --raw-field "RUN_MODE=Hyperopt"
+else
+  SOURCE_REPOSITORY=$(gh variable get SOURCE_REPOSITORY --repo "$REPO_NAME")
+  gh variable set PARAMS_JSON --repo "$SOURCE_REPOSITORY" --body "$PARAMS_JSON"
+  gh workflow run "main.yml" --repo "$SOURCE_REPOSITORY" --raw-field "RUN_MODE=MEC30" --raw-field "REMOVE_RUNNER=true"
+fi
+
+echo "Canceling the current workflow..."
+gh run cancel $GITHUB_RUN_ID --repo "$REPO_NAME"
+
+# Sleep briefly to ensure the cancellation goes through before the step finishes
+sleep 10 
+exit 0
